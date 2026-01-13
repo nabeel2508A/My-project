@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  </head>
+  <style>
+    .face{
+        margin-top: 100px;
+        
+    }
+    .name{
+        padding-top: 15%;
+    }
+    .name span{
+        color: blue;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 60px;
+    }
+    .name p{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 27px;
+    }
+    .name1{
+        padding: 10%;
+        
+    }
+    .for{
+        box-shadow: 1px 1px 10px gray;
+       
+       padding: 10px;
+       border-radius: 10px;
+    }
+    .logbut{
+        border: none;
+        outline: none;
+        background: rgb(25, 25, 254);
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        transition: 0.5s;
+        font-weight: bold;
+    }
+    .logbut:hover{
+        transform: scale(0.95);
+        box-shadow: 1px 1px 5px blue;
+    }
+    .para a{
+       text-align: center;
+        color: blue;
+        font-family: Arial, Helvetica, sans-serif; 
+        text-decoration: none;
+        margin-left: 30%;  
+    }
+    .div{
+        width: 100%;
+        height: 2px;
+        background: grey;
+        opacity: 0.5;
+    }
+    .creat{
+        background: rgb(28, 159, 28);
+        border: none;
+        outline: none;
+        color: white;
+        border-radius: 5px;
+        margin-left: 27%;
+        font-size: large;
+        transition: 0.5s;
+    }
+    .creat:hover{
+        transform: scale(0.95);
+         box-shadow: 1px 1px 5px rgb(11, 88, 11);
+        
+    }
+  </style>
+  <body>
+      <div class="container">
+        <div class="row face">
+            <div class="col-sm-6 col-md-6 col-lg-6 col-12 name">
+                <span>facebook</span>
+                <p>Connect with friend and the world around your on Facebook</p>
+            </div>
+            <div class="col-sm-6 col-md-6 col-lg-6 col-12  name1">
+                <div class="for">
+                   <form onsubmit="return loginUser()">
+                        <div class="form-group">
+                        
+                        <input type="text"
+                            class="form-control" id="username"  placeholder="Enter Your Name" onkeydown="goToPassword(event)">
+                        
+                        </div>
+                        <div class="form-group">
+                        
+                        <input type="password"
+                            class="form-control" id="password" placeholder="Enter Your password">
+                        
+                        </div>
+
+                        <button type="submit" class="logbut btn-block btn-lg">Login in</button>
+                        <p class="para mt-2 "><a href="">Forget password</a></p>
+
+                        <div class="div"></div>
+
+                        <button type="button" class="creat btn-lg mt-3 ">Creat Account</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+      </div>
+      <script>
+        function loginUser() {
+            
+        var username = document.getElementById("username").value;
+        var password = document.getElementById("password").value;
+
+        var realUser = "Nabeel";
+        var realPass = "12345";
+
+            if (username == realUser && password == realPass)
+             {
+              alert("Done ✅");
+             } 
+             else {
+                alert("Not Match ❌");
+             }
+
+            }
+            function goToPassword(e) {
+    if (e.key === "Enter") {
+        e.preventDefault(); // submit rok do
+        document.getElementById("password").focus(); // password box me jao
+    }
+    }
+
+
+
+
+
+
+      </script>
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  </body>
+</html>
